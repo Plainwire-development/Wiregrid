@@ -43,7 +43,7 @@ defmodule Wiregrid.MixProject do
   # supported PostgreSQL, Redis, Scylla and Cowboy boundaries in CI.
   defp deps do
     [
-      {:postgrex, "~> 0.22.4", only: :test},
+      {:postgrex, "~> 0.23.0", only: :test},
       # Keep Postgrex's optional numeric codec above the allocation-DoS fixes.
       {:decimal, "~> 3.1.2", only: :test},
       {:redix, "~> 1.9", only: :test},
